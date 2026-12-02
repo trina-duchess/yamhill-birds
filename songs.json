@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-01",
+ "updated": "2026-12-02",
  "birds": {
   "Turdus migratorius": {
    "song": {
@@ -23,22 +23,22 @@
   },
   "Melospiza melodia": {
    "song": {
-    "id": "1153739",
-    "type": "call, song",
-    "file": "https://xeno-canto.org/1153739/download",
-    "len": "0:52",
-    "who": "Ed Pandolfino",
+    "id": "1197888",
+    "type": "subsong",
+    "file": "https://xeno-canto.org/1197888/download",
+    "len": "0:57",
+    "who": "Bill Pyle",
     "lic": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
-    "where": "Barker Pass Rd-Blackwood Cyn, Placer County, California, United States"
+    "where": "Spruce Cape vicinity, Kodiak Isl., Kodiak Isl., Kodiak Isl. Borough, Alaska, United States"
    },
    "call": {
-    "id": "1074021",
+    "id": "1190669",
     "type": "call",
-    "file": "https://xeno-canto.org/1074021/download",
-    "len": "0:47",
-    "who": "Greg Irving",
+    "file": "https://xeno-canto.org/1190669/download",
+    "len": "0:10",
+    "who": "Richard E. Webster",
     "lic": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
-    "where": "Dungeness Recreation Area, Clallam County, Washington, United States"
+    "where": "San Bernardino National Wildlife Refuge, Cochise County, Arizona, United States"
    }
   },
   "Pipilo maculatus": {
@@ -112,33 +112,33 @@
     "where": "Grand Canyon Village, Coconino County, Arizona, United States"
    },
    "call": {
-    "id": "1024967",
+    "id": "1190655",
     "type": "call",
-    "file": "https://xeno-canto.org/1024967/download",
-    "len": "0:47",
-    "who": "Greg Irving",
+    "file": "https://xeno-canto.org/1190655/download",
+    "len": "0:36",
+    "who": "Scott Olmstead",
     "lic": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
-    "where": "Dungeness Trails, Sequim, Clallam County, Washington, United States"
+    "where": "Redington Pass (MP 10 vicinity), Pima County, Arizona, United States"
    }
   },
   "Thryomanes bewickii": {
    "song": {
-    "id": "1139582",
+    "id": "1197696",
     "type": "song",
-    "file": "https://xeno-canto.org/1139582/download",
-    "len": "1:21",
-    "who": "Ed Pandolfino",
+    "file": "https://xeno-canto.org/1197696/download",
+    "len": "2:42",
+    "who": "Richard E. Webster",
     "lic": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
-    "where": "Elk Mtn Rd, Lake County, California, United States"
+    "where": "Rancho Lomitas, Starr County, Texas, United States"
    },
    "call": {
-    "id": "1103027",
+    "id": "1197637",
     "type": "call, song",
-    "file": "https://xeno-canto.org/1103027/download",
-    "len": "5:35",
-    "who": "Ed Pandolfino",
+    "file": "https://xeno-canto.org/1197637/download",
+    "len": "6:18",
+    "who": "Richard E. Webster",
     "lic": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
-    "where": "Blue Ridge Road, Solano County, California, United States"
+    "where": "Kickapoo Cavern State Park, Kinney County, Texas, United States"
    }
   },
   "Cyanocitta stelleri": {
@@ -192,13 +192,13 @@
     "where": "Royse City, Collin County, Texas, United States"
    },
    "call": {
-    "id": "1172881",
-    "type": "begging call, call",
-    "file": "https://xeno-canto.org/1172881/download",
-    "len": "0:57",
-    "who": "Rachel Thurman",
-    "lic": "https://creativecommons.org/licenses/by/4.0/",
-    "where": "Stephen Richards Memorial Drive and Mendenhall Loop Road (near  Juneau), Juneau City and Borough, Alaska, United States"
+    "id": "1197891",
+    "type": "call",
+    "file": "https://xeno-canto.org/1197891/download",
+    "len": "1:12",
+    "who": "Bill Pyle",
+    "lic": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "where": "Vicinity of Kalsin Cr. at Chiniak Hwy.crossing, Kodiak Isl., Kodiak Isl. Borough, Alaska, United States"
    }
   },
   "Colaptes auratus": {
@@ -383,13 +383,13 @@
   },
   "Agelaius phoeniceus": {
    "song": {
-    "id": "1148215",
-    "type": "song",
-    "file": "https://xeno-canto.org/1148215/download",
-    "len": "0:35",
-    "who": "Pat Goltz",
+    "id": "1196252",
+    "type": "call, song",
+    "file": "https://xeno-canto.org/1196252/download",
+    "len": "1:02",
+    "who": "Richard E. Webster",
     "lic": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
-    "where": "Sweetwater Wetlands Park (near  Tucson), Pima County, Arizona, United States"
+    "where": "Lake Balmorhea, Reeves, Texas, United States"
    },
    "call": {
     "id": "1089594",
@@ -534,13 +534,13 @@
     "where": "Laramie River Road, Larimer County, Colorado, United States"
    },
    "call": {
-    "id": "1027115",
-    "type": "begging call",
-    "file": "https://xeno-canto.org/1027115/download",
-    "len": "1:35",
-    "who": "Paul Driver",
+    "id": "1196769",
+    "type": "call",
+    "file": "https://xeno-canto.org/1196769/download",
+    "len": "0:56",
+    "who": "Richard E. Webster",
     "lic": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
-    "where": "Brigantine National Wildlife Refuge, NJ, United States"
+    "where": "Santa Margarita Ranch, Starr County, Texas, United States"
    }
   },
   "Ardea herodias": {
@@ -716,13 +716,13 @@
   },
   "Zonotrichia atricapilla": {
    "song": {
-    "id": "1173335",
+    "id": "1197816",
     "type": "song",
-    "file": "https://xeno-canto.org/1173335/download",
-    "len": "1:21",
-    "who": "Anne McCormack",
+    "file": "https://xeno-canto.org/1197816/download",
+    "len": "1:59",
+    "who": "Bill Pyle",
     "lic": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
-    "where": "Nome Census Area, Alaska, United States"
+    "where": "Spruce Cape site, Kodiak Isl., Kodiak Isl. Borough, Alaska, United States"
    },
    "call": {
     "id": "1068836",
@@ -825,13 +825,13 @@
     "where": "Pearl Lake Rd, Lisbon, Grafton County, New Hampshire, United States"
    },
    "call": {
-    "id": "780788",
+    "id": "1197869",
     "type": "call",
-    "file": "https://xeno-canto.org/780788/download",
-    "len": "0:29",
-    "who": "Paul Driver",
+    "file": "https://xeno-canto.org/1197869/download",
+    "len": "0:51",
+    "who": "Bill Pyle",
     "lic": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
-    "where": "J.N. \"Ding\" Darling National Wildlife Refuge (near  Sanibel), Lee County, Florida, United States"
+    "where": "Vicinity of Beaver Pond near Termination Pt. Trail, Kodiak Isl., Kodiak Isl. Borough, Alaska, United States"
    }
   },
   "Pheucticus melanocephalus": {
